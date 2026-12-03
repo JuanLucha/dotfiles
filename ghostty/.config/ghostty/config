@@ -6,3 +6,9 @@ theme = halloween
 # Optional: install https://github.com/lucha/ghostty-80s and uncomment for a CRT look
 # custom-shader = shaders/crt80s.glsl
 # custom-shader-animation = false
+
+# Start every new session in the agent home repo
+working-directory = /Users/lucha/cyber-brain
+window-inherit-working-directory = false
+tab-inherit-working-directory = false
+split-inherit-working-directory = false
